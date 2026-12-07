@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataVersion": "1.0.1",
+  "id": "2026-2027-HK2",
+  "name": "Học kỳ II năm học 2026–2027",
+  "academicYear": "2026-2027",
+  "term": 2,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "observedStartDate": "2027-02-15",
+  "observedEndDate": "2027-06-05",
+  "sourceImageCount": 14,
+  "sourceGroupCount": 2,
+  "sourceFiltered": true,
+  "completeSchoolCatalog": false,
+  "recurrence": "weekly",
+  "exceptionsKnown": false
+}
